@@ -1,0 +1,6 @@
+If you'd like to submit patterns to the A11Y Project make sure to do the following…
+
+1. [Make a CodePen](http://codepen.io/pen)
+2. [Submit your pen to our Issue Tracker](https://github.com/a11yproject/a11yproject.com/issues/new) w/the name of your pattern as the title.
+3. Wait for the community to give you feedback and approval
+4. “Git” down and boogie ![boogie dance](http://bukk.it/gitdown.gif)
