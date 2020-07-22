@@ -6,7 +6,7 @@ These are outstanding, long-term issues we are currently aware of, and are worki
 
 | Severity | Issue | Reasoning |
 | :-: | :--- | :--- |
-| Serious | ARIA hidden element must not contain focusable elements | This issue is caused by how Eleventy generates reference links for heading elements. We will file bugs against their issue tracker to fix this. |
+| **Serious** | ARIA hidden element must not contain focusable elements | This issue is caused by how Eleventy generates reference links for heading elements. We will file bugs against their issue tracker to fix this. |
 
 
 ## False positives
@@ -17,10 +17,10 @@ These are outstanding, long-term issues we are currently aware of, and are worki
 
 | Severity | Issue | Reasoning |
 | :-: | :--- | :--- |
-| Minor | Links with the same name have a similar purpose | Repeated links are intentional, for cases like re-emphasizing an important call-to-action as someone navigates through the page. |
+| **Minor** | Links with the same name have a similar purpose | Repeated links are intentional, for cases like re-emphasizing an important call-to-action as someone navigates through the page. |
 
 ### Resources
 
 | Severity | Issue | Reasoning |
 | :-: | :--- | :--- |
-| Serious | Insufficient color contrast | Contrast issues are being triggered as something to inspect, as the tool can't determine the contrast of an image placed using `background-image`. Images are both sufficient contrast and decorative. |
+| **Serious** | Insufficient color contrast | Contrast issues are being triggered as something to inspect, as the tool can't determine the contrast of an image placed using `background-image`. Images are both sufficient contrast and decorative. |
