@@ -1,10 +1,14 @@
 ## Known accessibility issues
 
+These are outstanding, long-term issues we are currently aware of, and are working to fix. Please also check our [Issue tracker](https://github.com/a11yproject/a11yproject.com/issues?q=is%3Aissue+is%3Aopen+label%3AAccessibility) for shorter-term issues.
+
+<!--
 ### Page
 
 | Severity | Issue | Reasoning |
 | :-: | :--- | :--- |
 | | | |
+-->
 
 
 ## False positives
