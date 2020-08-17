@@ -2,12 +2,6 @@
 
 These are outstanding, long-term issues we are currently aware of, and are working to fix. Please also check our [Issue tracker](https://github.com/a11yproject/a11yproject.com/issues?q=is%3Aissue+is%3Aopen+label%3AAccessibility) for shorter-term issues.
 
-## Posts and Announcements
-
-| Severity | Issue | Reasoning |
-| :-: | :--- | :--- |
-| **Serious** | ARIA hidden element must not contain focusable elements | This issue is caused by how Eleventy generates reference links for heading elements. We will file bugs against their issue tracker to fix this. |
-
 
 ## False positives
 
